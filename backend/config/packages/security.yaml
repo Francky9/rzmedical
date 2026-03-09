@@ -1,0 +1,49 @@
+security:
+    password_hashers:
+        App\Entity\Admin:
+            algorithm: auto
+
+    providers:
+        admins:
+            entity:
+                class: App\Entity\Admin
+                property: rztest   
+
+    firewalls:
+        dev:
+            pattern: ^/(_(profiler|wdt)|css|images|js)/
+            security: false
+
+        login:
+            pattern: ^/api/login
+            stateless: true
+            json_login:
+                check_path: api_login                 
+                username_path: rztest
+                password_path: password
+                success_handler: lexik_jwt_authentication.handler.authentication_success
+                failure_handler: lexik_jwt_authentication.handler.authentication_failure
+            provider: admins
+
+        api:
+            pattern: ^/api
+            stateless: true
+            provider: admins
+            jwt: ~                                
+
+   
+    access_control:
+        # 1. Login  public
+        - { path: ^/api/login, roles: PUBLIC_ACCESS }
+
+        # 2. Liste des produits public
+        - { path: ^/api/products$, methods: ['GET'], roles: PUBLIC_ACCESS }
+
+        # 3. Liste des catégories public
+        - { path: ^/api/products/categories, methods: ['GET'], roles: PUBLIC_ACCESS }
+
+        # 4. Toutes les opérations d'écriture ADMIN
+        - { path: ^/api/products, methods: ['POST', 'PUT', 'PATCH', 'DELETE'], roles: ROLE_ADMIN }
+
+        # 5. Tout le reste de l'API avec authentifiation
+        - { path: ^/api, roles: IS_AUTHENTICATED_FULLY }

@@ -1,0 +1,106 @@
+.footer {
+  background: #1f496e;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.newsletter-section {
+  background: #1f496e;
+}
+
+.newsletter-section h4 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.newsletter-input {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 8px 0 0 8px;
+  padding: 14px 20px;
+  color: white;
+  font-size: 1.1rem;
+  width: 320px;
+}
+
+.newsletter-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.btn.newsletter-btn {
+  background: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  padding: 14px 20px;
+  font-size: 1.4rem;
+  transition: background 0.3s;
+}
+
+.btn.newsletter-btn:hover {
+  background: #d35400;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  transition: opacity 0.3s;
+}
+
+.social-icons a:hover {
+  opacity: 0.8;
+}
+
+.container.position-relative {
+  position: relative;
+}
+
+.vertical-divider {
+  position: absolute;
+  top: 30px;
+  bottom: 30px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.112);
+  z-index: 10;
+}
+
+.divider-left {
+  left: 33.3333%;
+}
+
+.divider-right {
+  left: 66.6666%;
+}
+
+.d-none.d-lg-block {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+      .newsletter-form {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .newsletter-input {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .footer-links {
+    display: inline-block;
+  }
+  .newsletter-btn {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+}

@@ -1,0 +1,132 @@
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)), url('../public/images/HeroImg/materiel.jpg') center center / cover no-repeat;
+
+  color: #fff;
+  max-height: 70vh;
+  margin-top: 6.1%;
+  padding: 120px 5% 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section1 {
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)), url('../public/images/HeroImg/IBIOM_-_Fauteuil_de_dialyse_TRIAD_HMR.jpg') center center / cover no-repeat;
+
+  color: #fff;
+  max-height: 70vh;
+  margin-top: 6.1%;
+  padding: 120px 5% 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section2 {
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)), url('../public/images/HeroImg/equiper-pharmacie-avec-rdm.jpg') center center / cover no-repeat;
+
+  color: #fff;
+  max-height: 70vh;
+  margin-top: 6.1%;
+  /*  */
+  padding: 120px 5% 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.arch-shape {
+  width: 680px;
+  height: 680px;
+  background: url('../public/images/HeroImg/docteur2.jpg')
+    center center / cover no-repeat;
+  border-radius: 400px 400px 0 400px;
+  margin-left: 25%;
+  position: relative;
+  overflow: visible;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 15px solid white;
+  box-sizing: border-box;
+}
+
+.arch-shape1 {
+  width: 680px;
+  height: 680px;
+  background: url('../public/images/HeroImg/materiel2.jpg') center center / cover no-repeat;
+  border-radius: 400px 400px 0 400px;
+  margin-left: 25%;
+  position: relative;
+  overflow: visible;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 15px solid white;
+  box-sizing: border-box;
+}
+
+.arch-shape2 {
+  width: 680px;
+  height: 680px;
+  background: url('../public/images/HeroImg/docteur.jpeg') center center / cover no-repeat;
+  border-radius: 400px 400px 0 400px;
+  margin-left: 25%;
+  position: relative;
+  overflow: visible;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 15px solid white;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+      .hero-section,
+  .hero-section1,
+  .hero-section2 {
+    text-align: center;
+    margin-top: 90px;
+    padding: 60px 20px 40px;
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .hero-section h1,
+  .hero-section1 h1,
+  .hero-section2 h1 {
+    font-size: 1.6rem;
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .hero-section p,
+  .hero-section1 p,
+  .hero-section2 p {
+    font-size: 0.9rem;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .btn-hero {
+    position: static;
+    margin: 15px auto 0;
+    display: inline-block;
+  }
+
+  .arch-shape,
+  .arch-shape1,
+  .arch-shape2 {
+    width: 260px;
+    height: 320px;
+    border-radius: 400px 400px 400px 400px;
+    margin: 30px auto 0;
+    position: relative;
+    left: auto;
+    bottom: auto;
+  }
+
+}

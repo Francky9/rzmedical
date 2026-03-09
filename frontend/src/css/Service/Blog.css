@@ -1,0 +1,157 @@
+/* src/components/Service/Blog.css */
+
+.services-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.section-header {
+  margin-bottom: 70px;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.underline {
+  width: 90px;
+  height: 5px;
+  background: #2b7ed7;
+  border-radius: 3px;
+  margin: 0 auto 1.5rem;
+}
+
+.section-subtitle {
+  font-size: 1.25rem;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Grille des services */
+.services-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* Carte service */
+.service-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
+}
+
+/* Inverse l'ordre image/contenu */
+.service-card.reverse {
+  grid-template-columns: 1fr 1fr;
+  direction: rtl;
+}
+
+.service-card.reverse .service-image {
+  order: 2;
+}
+
+.service-card.reverse .service-content {
+  order: 1;
+  text-align: right;
+  padding-right: 0;
+  padding-left: 60px;
+}
+
+/* Image */
+.service-image {
+  height: 420px;
+  overflow: hidden;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.08);
+}
+
+/* Contenu texte */
+.service-content {
+  padding: 40px 60px 40px 0;
+}
+
+.service-title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.service-desc {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #475569;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .service-card,
+  .service-card.reverse {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center !important;
+  }
+
+  .service-card.reverse .service-content {
+    padding: 0 30px;
+    text-align: center !important;
+  }
+
+  .service-image {
+    height: 360px;
+  }
+
+  .service-content {
+    padding: 0 30px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .services-section {
+    padding: 60px 0;
+  }
+
+  .service-image {
+    height: 300px;
+  }
+
+  .service-title {
+    font-size: 1.8rem;
+  }
+
+  .service-desc {
+    font-size: 1rem;
+  }
+}

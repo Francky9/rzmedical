@@ -1,0 +1,65 @@
+.avantage-section {
+  background: #f4f4f4;
+  padding: 80px 0;
+}
+
+.avantage-title {
+  color: #2f6ea4;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.avantage-subtitle {
+  color: #6c757d;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.avantage-description {
+  max-width: 850px;
+  margin: 20px auto 0 auto;
+  color: #666;
+  line-height: 1.7;
+}
+
+.avantage-card {
+  padding: 40px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.avantage-card:hover {
+  transform: translateY(-5px);
+}
+
+.avantage-card.blue {
+  background: #3f7fb6;
+  color: white;
+}
+
+.avantage-card.white {
+  background: white;
+  color: #555;
+}
+
+.avantage-card h4 {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.avantage-icon {
+  font-size: 40px;
+}
+
+.avantage-icon.dark {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+      .row>div {
+    text-align: center !important;
+  }
+
+}

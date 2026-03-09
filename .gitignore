@@ -1,0 +1,54 @@
+# ----------------------------------------
+# Symfony / PHP
+# ----------------------------------------
+vendor/
+var/cache/
+var/log/
+var/sessions/
+var/.php_cs.cache
+.phpunit.result.cache
+.php_cs.cache
+
+# Fichiers d'environnement sensibles – JAMAIS commit
+.env.local
+.env.*.local
+.env.test.local
+
+# Symfony Flex auto-generated
+.migrations_versions/
+public/bundles/
+
+# ----------------------------------------
+# React / Vite / Node / Frontend
+# ----------------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.log
+coverage/
+.playwright/
+.vite/
+
+# ----------------------------------------
+# Uploads / Fichiers générés / temporaires
+# ----------------------------------------
+public/uploads/*
+!/public/uploads/.gitkeep   # garde le dossier vide si tu veux
+
+# ----------------------------------------
+# Éditeurs & OS
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.sublime-*
+*.code-workspace
+
+# ----------------------------------------
+# Autres
+# ----------------------------------------
+composer.lock    # optionnel – beaucoup le committent, d'autres non (débat)
+package-lock.json   # ou yarn.lock / pnpm-lock.yaml – à committer normalement

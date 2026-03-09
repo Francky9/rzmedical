@@ -1,0 +1,21 @@
+#about {
+    margin-bottom: 10%;
+}
+
+@media (max-width: 768px) {
+    .ApropsCard {
+        height: 150px;
+        width: 150px;
+    }
+    .raw{
+        flex-wrap: wrap;
+    }
+
+    .CardApp{
+        margin-bottom: 100px;
+    }
+    .IconCard {
+        max-height: 35px;
+        max-width: 35px;
+    }
+}
