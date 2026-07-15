@@ -1,21 +1,51 @@
 #about {
-    margin-bottom: 10%;
+  background-image: url('/images/about.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 65vh;
+  padding: 10% 0;
+  margin-bottom: 10%
 }
 
-@media (max-width: 768px) {
-    .ApropsCard {
-        height: 150px;
-        width: 150px;
-    }
-    .raw{
-        flex-wrap: wrap;
-    }
+.card-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 5%;
+  position: absolute;
+  top: 75%;
+}
 
-    .CardApp{
-        margin-bottom: 100px;
-    }
-    .IconCard {
-        max-height: 35px;
-        max-width: 35px;
-    }
+@media (max-width: 992px) {
+
+  #about {
+    height: auto;
+  }
+
+  .ApropsCard {
+    width: 75%;
+  }
+
+  .card-container {
+    position: static !important;
+  }
+
+}
+
+@media (max-width: 767px) {
+
+  .CardApp {
+    bottom: -70px;
+  }
+
+  .ApropsCard {
+    max-width: 267px;
+    height: 267px;
+    margin: auto;
+  }
+
+  .IconCard {
+    width: 35px !important;
+  }
 }

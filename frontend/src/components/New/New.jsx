@@ -9,63 +9,47 @@ const { Title } = Typography;
 const AccueilBannieres = () => {
   return (
     <div className="bannieres-container">
-      <Card
-        hoverable
-        className="banniere-card"
-        cover={
-          <div className="banniere-cover">
-            <img
-              alt="Contact"
-              src="/images/NewImg/test7.png"
-              className="banniere-image"
-            />
-            <div className="banniere-overlay">
-              <Title level={3} className="banniere-title">
-                Tous nos produits
-              </Title>
-            <Link to="/prod">
-              <Button
-                type="primary"
-                size="large"
-                className="banniere-button"
-                onClick={() => console.log('Ouvrir contact')}
-              >
-                produits
-              </Button>
-              </Link>
+      <Link to="/prod">
+        <Card
+          hoverable
+          className="banniere-card"
+          cover={
+            <div className="banniere-cover">
+              <img
+                alt="Contact"
+                src="/images/NewImg/test7.png"
+                className="banniere-image"
+              />
+              <div className="banniere-overlay">
+                <Title level={3} className="banniere-title">
+                  Tous nos produits
+                </Title>
+              </div>
             </div>
-          </div>
-        }
-      />
+          }
+        />
+      </Link>
 
-      <Card
-        hoverable
-        className="banniere-card"
-        cover={
-          <div className="banniere-cover">
-            <img
-              alt="Contact"
-              src="/images/NewImg/contactez-moi.jpg"
-              className="banniere-image"
-            />
-            <div className="banniere-overlay">
-              <Title level={3} className="banniere-title">
-                Contactez-Nous
-              </Title>
-              <Link to="/contacts">
-              <Button
-                type="primary"
-                size="large"
-                className="banniere-button"
-                onClick={() => console.log('Ouvrir contact')}
-              >
-                Nous contacter
-              </Button>
-              </Link>
+      <Link to="/contacts">
+        <Card
+          hoverable
+          className="banniere-card"
+          cover={
+            <div className="banniere-cover">
+              <img
+                alt="Contact"
+                src="/images/NewImg/contactez-moi.jpg"
+                className="banniere-image"
+              />
+              <div className="banniere-overlay">
+                <Title level={3} className="banniere-title">
+                  Contactez-Nous
+                </Title>
+              </div>
             </div>
-          </div>
-        }
-      />
+          }
+        />
+      </Link>
     </div>
   );
 };

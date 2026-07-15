@@ -23,6 +23,7 @@ import {
   LoadingOutlined,
 } from "@ant-design/icons";
 
+
 const API_BASE_URL = "http://localhost:8000";
 
 export default function ProductsAdmin() {
@@ -404,14 +405,6 @@ export default function ProductsAdmin() {
           style={{ margin: "100px 0", color: "#94a3b8" }}
         />
       )}
-
-      {/* CSS inline hover*/}
-      <style jsx global>{`
-        .hover-row:hover > td {
-          background: rgba(59, 130, 246, 0.05) !important;
-          transition: background 0.3s ease;
-        }
-      `}</style>
     </div>
   );
 }

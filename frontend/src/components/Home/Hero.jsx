@@ -6,16 +6,18 @@ export default function Hero() {
     <Carousel autoplay={{ dotDuration: true }} autoplaySpeed={5000} id="home">
 
       {/* SLIDE 1 */}
-      <div>
+     <div>
         <section className="container-fluid hero-section2">
-          <div className="row align-items-center justify-content-center">
-            <div className="col-lg-6 text-md-start text-center">
+          <div className="row ">
+            <div className="col-lg-7 text-md-start text-center">
               <h1 className="fw-bold display-4 mb-2">
-                Bienvenue sur RZ Medical,votre partenaire en équipement médical. <br />
+                Bienvenue sur RZ Medical,<br />
+                votre partenaire en 
+                équipement médical.  <br />
               </h1>
             </div>
 
-            <div className="col-lg-6 col-md-5  justify-content-center">
+            <div className="col-lg-6 ">
               <div className="arch-shape2">
                 
               </div>
@@ -27,14 +29,14 @@ export default function Hero() {
       {/* SLIDE 2 */}
       <div>
         <section className="container-fluid hero-section1">
-          <div className="row align-items-center justify-content-center">
-            <div className="col-lg-6 text-md-start text-center">
+          <div className="row ">
+            <div className="col-lg-7 text-md-start text-center">
               <h1 className="fw-bold display-4 mb-2">
                Découvrez une large gamme d'équipements médicaux pour accompager vos soins. <br />
               </h1>
             </div>
 
-            <div className="col-lg-6 col-md-5  justify-content-center">
+            <div className="col-lg-6 ">
               <div className="arch-shape1">
                 
               </div>
@@ -46,14 +48,14 @@ export default function Hero() {
       {/* SLIDE 3 */}
     <div>
         <section className="container-fluid hero-section">
-          <div className="row align-items-center justify-content-center">
-            <div className="col-lg-6 text-md-start text-center">
+          <div className="row ">
+            <div className="col-lg-7 text-md-start text-center">
               <h1 className="fw-bold display-4 mb-2">
                 Nous sommes là pour répondre à vos besoins avec des solutions fiables et adaptées. <br />
               </h1>
             </div>
 
-            <div className="col-lg-6 col-md-5  justify-content-center">
+            <div className="col-lg-6 ">
               <div className="arch-shape">
                 
               </div>

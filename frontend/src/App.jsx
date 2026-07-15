@@ -6,7 +6,6 @@ import Hero from "./components/Home/Hero";
 import Benefits from "./components/Home/Benefits";
 import Products from "./components/Product/Products";
 import Contacts from "./components/Contacts/Contacts";
-import RecentProducts from "./components/Product/RecentProducts";
 import New from "./components/New/New";
 import Blog from "./components/Service/Blog";
 import About from "./components/About/About";
@@ -43,7 +42,7 @@ export default function App() {
             <Hero />
             <Benefits />
             <New />
-            <RecentProducts />
+            <Products></Products>
             <Blog />
             <About />
             <Avantage />

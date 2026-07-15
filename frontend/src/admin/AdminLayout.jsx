@@ -85,7 +85,7 @@ export default function AdminLayout() {
               ),
             },
           ]}
-          itemStyle={{
+          styles={{
             transition: "all 0.3s ease",
           }}
         />

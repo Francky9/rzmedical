@@ -10,6 +10,7 @@ import {
   Spin,
 } from "antd";
 import { LockOutlined, UserOutlined } from "@ant-design/icons";
+import "../css/Admin/login.css"
 
 const { Title, Text } = Typography;
 
@@ -191,13 +192,6 @@ export default function AdminLogin() {
         </Form>
       </Card>
 
-      {/* Animation CSS  */}
-      <style jsx global>{`
-        @keyframes pulse {
-          0% { opacity: 0.4; transform: scale(1); }
-          100% { opacity: 0.15; transform: scale(1.3); }
-        }
-      `}</style>
     </div>
   );
 }

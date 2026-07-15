@@ -4,17 +4,10 @@ export default function About() {
     <section
       id="about"
       className="position-relative mt-5 w-100"
-      style={{
-        backgroundImage: "url('/images/about.png')",
-        backgroundRepeat: "no-repeat",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        height: "65vh",
-      }}
     >
       {/* OVERLAY */}
       <div
-        className="d-none d-md-block position-absolute top-0 start-0 w-100 h-100"
+        className="position-absolute top-0 start-0 w-100 h-100"
         style={{
           backgroundColor: "#0870CF",
           opacity: 0.3,
@@ -23,25 +16,22 @@ export default function About() {
 
       {/* TITLE */}
       <h1
-        className="fw-bold text-center text-md-start position-md-absolute"
+        className="fw-bold text-center mb-5"
         style={{
           fontSize: "3rem",
           color: "#fff",
-          maxWidth: "350px",
-          top: "30%",
-          left: "8%",
-          transform: "translateY(-50%)",
           position: "relative",
-          padding: "1rem",
         }}
       >
-        A propos de RZ Medical
+        A propos de RZ <br /> Medical
       </h1>
 
       {/* STATS CARDS */}
+      {/* <div
+        className="container position-absolute start-50 translate-middle-x card-container"
+      > */}
       <div
-        className="CardApp container position-absolute start-50 translate-middle-x"
-        style={{ bottom: "-100px" }}
+        className="card-container"
       >
         <div className="row g-4 justify-content-between">
 
@@ -51,14 +41,14 @@ export default function About() {
             { icon: "/images/icon3.png", text: "Livraison dans tout le pays" },
             { icon: "/images/icon4.png", text: "+1000 produits disponibles" },
           ].map((item, index) => (
-            <div key={index} className="col-lg-3 col-md-6">
+            <div key={index} className="d-flex justify-content-center col-lg-3 col-md-6 col-sm-6">
               <div
                 className="ApropsCard rounded d-flex flex-column justify-content-center align-items-center text-center p-4"
                 style={{
                   background: "rgba(2, 93, 176, 0.9)",
                   backdropFilter: "blur(10px)",
                   color: "#fff",
-                  aspectRatio: "1 / 1", 
+                  aspectRatio: "1 / 1",
                 }}
               >
                 <img
@@ -78,7 +68,7 @@ export default function About() {
           ))}
 
         </div>
-      </div>
+      </div>  
     </section>
   );
 }

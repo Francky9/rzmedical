@@ -1,44 +1,25 @@
-.benefits-section {
-  background: #ffffff;
+.container-benefit{
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  margin: 20px;
 }
-
-.benefits-row {
-  position: relative;
-}
-
-.benefits-icon {
-  color: #000000;
-  flex-shrink: 0;
-  width: 40px;
-  text-align: center;
-}
-
-.benefits-section h5 {
-  font-size: 1.1rem;
-  color: rgb(0, 0, 0);
-  margin-bottom: 8px;
-}
-
-.benefits-section p {
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: rgba(0, 0, 0, 0.9);
-  margin: 0;
+.line{
+  height: 80px;
+  background: #000;
+  width: 2px;
+  border-radius: 5px;
 }
 @media (max-width: 768px) {
-      .benefits-item .d-flex {
-    justify-content: center !important;
-    text-align: center;
+    
+  .container-benefit {
+    flex-direction: column;
   }
-
-  .benefits-item div.text-start {
-    text-align: center !important;
-  }
-
-  .vertical-divider,
-  .divider-left,
-  .divider-right {
-    display: none;
+  .line{
+    height: 1px;
+    width: 120px;
+    margin: 5px;
   }
 
 }
+
